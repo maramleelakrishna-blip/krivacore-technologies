@@ -5,10 +5,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Contact | KriVaCore Technologies</title>
+    <meta name="description" content="Connect with KriVaCore Technologies for engineering services, technology solutions and project development enquiries.">
+
+    <title>Contact Us | KriVaCore Technologies</title>
 
     <link rel="icon" type="image/png" href="kv-icon.png">
-
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -19,22 +20,24 @@
         <nav class="navbar">
 
             <a href="index.html" class="brand-logo">
-    <img src="kv-icon.png" alt="KV" class="kv-icon">
+                <img src="kv-icon.png" alt="KriVaCore Technologies Logo" class="kv-icon">
 
-    <div class="logo">
-        KriVa<span>Core</span>
-        <small>TECHNOLOGIES</small>
-    </div>
-</a>
+                <div class="logo">
+                    KriVa<span>Core</span>
+                    <small>TECHNOLOGIES</small>
+                </div>
+            </a>
 
             <button class="menu-toggle" id="menu-toggle"
                 aria-label="Toggle navigation"
-                aria-expanded="false">
+                aria-expanded="false"
+                aria-controls="nav-links">
                 ☰
             </button>
 
             <ul class="nav-links" id="nav-links">
                 <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
                 <li><a href="services.html">Services</a></li>
                 <li><a href="contact.html" class="active">Contact</a></li>
             </ul>
@@ -46,14 +49,14 @@
     <section class="page-banner">
 
         <span class="hero-label">
-            CONNECT • COLLABORATE • INNOVATE
+            CONNECT • COLLABORATE • BUILD
         </span>
 
-        <h1>Contact Us</h1>
+        <h1>Let's Discuss Your Project</h1>
 
         <p>
-            Great innovations begin with a conversation.
-            Let's explore opportunities together.
+            Your ideas, our engineering approach.
+            Let's explore practical technology solutions together.
         </p>
 
     </section>
@@ -63,7 +66,7 @@
 
         <span class="section-label">GET IN TOUCH</span>
 
-        <h2>Let's Connect</h2>
+        <h2>Connect With KriVaCore</h2>
 
         <div class="contact-grid">
 
@@ -73,9 +76,9 @@
                 <h3>KriVaCore Technologies</h3>
 
                 <p>
-                    We welcome conversations with students,
-                    researchers, engineers and technology enthusiasts
-                    interested in innovation and product development.
+                    We welcome project enquiries from businesses,
+                    startups, educational institutions and students
+                    seeking engineering and technology solutions.
                 </p>
 
                 <div class="contact-item">
@@ -84,94 +87,78 @@
                 </div>
 
                 <div class="contact-item">
-                    <h4>Email</h4>
-                    <p id="contact-email">To be announced</p>
-                </div>
-
-                <div class="contact-item">
-                    <h4>Collaboration</h4>
-                    <p>Research, innovation and product development.</p>
+                    <h4>Business Email</h4>
+                    <p>Coming soon</p>
                 </div>
 
                 <div class="contact-item">
                     <h4>Business Enquiries</h4>
-                    <p>Technology partnerships and future opportunities.</p>
+                    <p>
+                        Custom software, embedded systems, IoT,
+                        automation, cloud and data solutions.
+                    </p>
+                </div>
+
+                <div class="contact-item">
+                    <h4>Academic Projects</h4>
+                    <p>
+                        Engineering project guidance,
+                        prototype development and technical support.
+                    </p>
                 </div>
 
             </div>
 
-            <!-- Contact Form -->
+            <!-- Project Enquiry Information -->
             <div class="contact-form">
 
-                <h3>Send an Enquiry</h3>
+                <h3>Project Enquiries</h3>
 
-                <form id="contact-form">
+                <p>
+                    Our online enquiry channel is currently
+                    being prepared and will be available soon.
+                </p>
 
-                    <div class="form-group">
-                        <label for="name">Full Name</label>
+                <h3 style="margin-top: 25px;">
+                    Information to Prepare
+                </h3>
 
-                        <input type="text"
-                            id="name"
-                            name="name"
-                            placeholder="Enter your name"
-                            maxlength="100"
-                            required>
-                    </div>
+                <ul class="service-list">
+                    <li>Your name or organization</li>
+                    <li>Required technology or service</li>
+                    <li>Project objectives and requirements</li>
+                    <li>Expected project timeline</li>
+                    <li>Estimated budget, if available</li>
+                </ul>
 
-                    <div class="form-group">
-                        <label for="email">Email Address</label>
+                <p class="form-note">
+                    We will publish our official business
+                    contact details once they are available.
+                </p>
 
-                        <input type="email"
-                            id="email"
-                            name="email"
-                            placeholder="Enter your email"
-                            required>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="subject">Enquiry Type</label>
-
-                        <select id="subject" name="subject" required>
-
-                            <option value="">Select enquiry type</option>
-                            <option>General Enquiry</option>
-                            <option>Student Collaboration</option>
-                            <option>Research and Development</option>
-                            <option>Product Development</option>
-                            <option>Business Partnership</option>
-                            <option>Other</option>
-
-                        </select>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="message">Message</label>
-
-                        <textarea id="message"
-                            name="message"
-                            rows="5"
-                            maxlength="2000"
-                            placeholder="Tell us about your enquiry..."
-                            required></textarea>
-                    </div>
-
-                    <button type="submit" class="btn primary-btn">
-                        Compose Enquiry
-                    </button>
-
-                    <p class="form-note">
-                        This form opens your email application
-                        when a contact address is configured.
-                        No information is stored on this website.
-                    </p>
-
-                    <p id="form-status" role="status"></p>
-
-                </form>
+                <a href="services.html" class="btn primary-btn">
+                    Explore Our Services
+                </a>
 
             </div>
 
         </div>
+
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta">
+
+        <h2>Engineering Ideas Into Reality.</h2>
+
+        <p>
+            Explore how KriVaCore Technologies aims to bring
+            innovative ideas and engineering concepts to life.
+        </p>
+
+        <a href="services.html" class="btn primary-btn">
+            Discover Our Services
+        </a>
 
     </section>
 
@@ -180,7 +167,9 @@
 
         <h3>KriVaCore Technologies</h3>
 
-        <p>Engineering Ideas into Reality.</p>
+        <p>Engineering Ideas Into Reality.</p>
+
+        <p>Engineering &amp; Technology Solutions</p>
 
         <p>
             &copy; 2026 KriVaCore Technologies.
@@ -189,6 +178,7 @@
 
     </footer>
 
+    <!-- Mobile Navigation -->
     <script src="script.js"></script>
 
 </body>

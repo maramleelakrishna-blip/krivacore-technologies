@@ -1,10 +1,4 @@
 
-// ================= COMPANY CONFIGURATION =================
-
-// Enter your official company email between the quotes.
-const companyEmail = "";
-
-
 // ================= MOBILE NAVIGATION =================
 
 const menuToggle = document.getElementById("menu-toggle");
@@ -12,110 +6,58 @@ const navLinks = document.getElementById("nav-links");
 
 if (menuToggle && navLinks) {
 
+    function closeMenu() {
+
+        navLinks.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.textContent = "☰";
+
+    }
+
     menuToggle.addEventListener("click", function () {
 
         const isOpen = navLinks.classList.toggle("open");
 
-        menuToggle.setAttribute("aria-expanded", isOpen);
-
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
         menuToggle.textContent = isOpen ? "✕" : "☰";
 
     });
 
+    // Close menu after selecting a navigation link
     navLinks.querySelectorAll("a").forEach(function (link) {
 
-        link.addEventListener("click", function () {
+        link.addEventListener("click", closeMenu);
 
-            navLinks.classList.remove("open");
+    });
 
-            menuToggle.setAttribute("aria-expanded", "false");
+    // Close menu when clicking outside
+    document.addEventListener("click", function (event) {
 
-            menuToggle.textContent = "☰";
+        if (!navLinks.contains(event.target) &&
+            !menuToggle.contains(event.target)) {
 
-        });
+            closeMenu();
+
+        }
+
+    });
+
+    // Close menu when pressing Escape
+    document.addEventListener("keydown", function (event) {
+
+        if (event.key === "Escape" &&
+            navLinks.classList.contains("open")) {
+
+            closeMenu();
+            menuToggle.focus();
+
+        }
 
     });
 
 }
 
 
-// ================= CONTACT EMAIL =================
-
-const contactEmail = document.getElementById("contact-email");
-
-if (contactEmail && companyEmail) {
-
-    const emailLink = document.createElement("a");
-
-    emailLink.href = "mailto:" + companyEmail;
-    emailLink.textContent = companyEmail;
-
-    contactEmail.replaceChildren(emailLink);
-
-}
-
-
-// ================= CONTACT FORM =================
-
-const contactForm = document.getElementById("contact-form");
-const formStatus = document.getElementById("form-status");
-
-if (contactForm && formStatus) {
-
-    contactForm.addEventListener("submit", function (event) {
-
-        event.preventDefault();
-
-        if (!companyEmail) {
-
-            formStatus.textContent =
-                "Our official contact email will be announced soon.";
-
-            return;
-
-        }
-
-        const name = document.getElementById("name").value.trim();
-
-        const email = document.getElementById("email").value.trim();
-
-        const subject = document.getElementById("subject").value;
-
-        const message = document.getElementById("message").value.trim();
-
-        if (!name || !email || !subject || !message) {
-
-            formStatus.textContent =
-                "Please complete all required fields.";
-
-            return;
-
-        }
-
-        const emailSubject = "KriVaCore Enquiry - " + subject;
-
-        const emailBody =
-            "Name: " + name + "\n" +
-            "Email: " + email + "\n" +
-            "Enquiry Type: " + subject + "\n\n" +
-            "Message:\n" + message;
-
-        const mailtoLink =
-            "mailto:" + companyEmail +
-            "?subject=" + encodeURIComponent(emailSubject) +
-            "&body=" + encodeURIComponent(emailBody);
-
-        formStatus.textContent =
-            "Please send your enquiry from your email application.";
-
-        window.location.href = mailtoLink;
-
-    });
-
-}
-
-
-// ================= STARTUP MESSAGE =================
+// ================= WEBSITE INITIALIZATION =================
 
 console.log("KriVaCore Technologies website initialized.");
-console.log("Engineering Ideas into Reality.");

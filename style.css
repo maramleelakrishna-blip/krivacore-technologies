@@ -700,3 +700,123 @@ footer p {
         font-size: 23px;
     }
 }
+
+
+/* ================= UI IMPROVEMENTS ================= */
+
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #007f99;
+    outline-offset: 5px;
+}
+
+.brand-logo {
+    flex-shrink: 0;
+}
+
+.nav-links a {
+    white-space: nowrap;
+}
+
+.card h3 {
+    line-height: 1.4;
+}
+
+.service-card {
+    height: 100%;
+}
+
+.contact-form .btn {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.contact-form .service-list {
+    margin-bottom: 20px;
+}
+
+
+/* ================= TABLET NAVIGATION ================= */
+
+@media (max-width: 900px) {
+
+    .menu-toggle {
+        display: block;
+        padding: 5px 10px;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: white;
+        flex-direction: column;
+        padding: 25px;
+        gap: 20px;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 8px 15px;
+    }
+
+}
+
+
+/* ================= SMALL MOBILE SCREENS ================= */
+
+@media (max-width: 400px) {
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .logo small {
+        font-size: 7px;
+        letter-spacing: 3px;
+    }
+
+    .kv-icon {
+        width: 35px;
+        height: 35px;
+    }
+
+    .hero h1 {
+        font-size: clamp(30px, 10vw, 40px);
+    }
+
+    .hero-label {
+        letter-spacing: 1px;
+        padding: 8px 12px;
+    }
+
+    .card,
+    .service-card {
+        padding: 25px;
+    }
+
+    .contact-info,
+    .contact-form {
+        padding: 22px;
+        min-width: 0;
+    }
+
+    .contact-form .btn {
+        width: 100%;
+    }
+
+}
